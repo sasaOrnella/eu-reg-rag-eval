@@ -1,5 +1,13 @@
 # Locked Test 生成与验收规则变更
 
+## v3.2 · 2026-12-03（Asia/Shanghai）
+
+- 评分前正式采用 [v3.2 协议](expansion_protocol_v3_2.md)、[v3.2 配额](locked_test_quotas_v3_2.json) 及 [v3.2 批次表](locked_test_batch_schedule_v3_2.csv)。gdpr-05 的一个序言数值 Low 格迁移至序言单跳 Low。
+- gdpr-04 v7 中 Q185 为条文单跳 Low，只留 Article 26(3)。gdpr-05 将一个条文单跳 Low 调至条文条件 Low。两部法规题量、证据类型边际和分层总量与 v3.1 一致。统计章节与 v3.1 字节相同。
+- [gdpr-04 v7](../candidates/gdpr_test_gdpr-04_v7/README.md) 为正式批次。v1–v6 交付、v6 批次归档、原资格审阅及变更记录均保留。待补审计原件的状态记录在协调端。权威证据余额维持原值。
+
+[v3.1 协议](expansion_protocol_v3.md) · [v3.1 配额](locked_test_quotas_v3.json) · [v3.1 批次表](locked_test_batch_schedule_v3_1.csv)
+
 ## v3.1 · 2026-11-27
 
 - 保持总量300与 Dev 80／Locked Test 220。根据项目所有者的定向修订，替换原来每法相同的新增联合配额，采用各90题的新题型与精确证据 × High/Low 格。

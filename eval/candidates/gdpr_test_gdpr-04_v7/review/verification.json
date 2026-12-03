@@ -1,0 +1,57 @@
+{
+  "exact_batches_observed": 4,
+  "exact_cumulative_through": 72,
+  "gdpr05_state": "quota_plan_only",
+  "gdpr90_types": {
+    "single_hop": 24,
+    "multi_hop": 22,
+    "conflicting_or_conditional": 17,
+    "numeric_or_table": 14,
+    "unanswerable": 13
+  },
+  "gdpr90_band": {
+    "high": 31,
+    "low": 46,
+    "na": 13
+  },
+  "gdpr90_evidence_type": {
+    "article_only": 56,
+    "recital_only": 15,
+    "mixed": 6,
+    "none": 13
+  },
+  "historical_units": 188,
+  "permanent_units": 126,
+  "new_test_once_or_twice": {
+    "2": 17,
+    "1": 45
+  },
+  "gdpr_balance": {
+    "art": 29,
+    "rec": 306
+  },
+  "q185_balance": 0,
+  "gdpr04_evidence_spans": 22,
+  "gdpr04_question_unit_uses": 20,
+  "gdpr04_used_units": 18,
+  "gdpr_with_v7_shared_units": [
+    "gdpr:art:13",
+    "gdpr:art:14",
+    "gdpr:art:18",
+    "gdpr:art:24",
+    "gdpr:art:25",
+    "gdpr:art:26",
+    "gdpr:art:32",
+    "gdpr:art:40",
+    "gdpr:art:41",
+    "gdpr:art:5",
+    "gdpr:art:50",
+    "gdpr:art:70",
+    "gdpr:art:76",
+    "gdpr:art:80",
+    "gdpr:art:88",
+    "gdpr:art:89",
+    "gdpr:art:92"
+  ],
+  "ledger_sha256": "27edfad6eb5dc2274917dd0ab315b40aafbfea83642f9e79700336f1bcca527e"
+}

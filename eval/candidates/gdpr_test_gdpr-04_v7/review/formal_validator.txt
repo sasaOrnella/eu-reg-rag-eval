@@ -1,0 +1,1 @@
+Annotation checks passed for partial batch gdpr-04. Independent semantic review required.

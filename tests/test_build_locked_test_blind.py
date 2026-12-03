@@ -34,3 +34,23 @@ def test_blind_balances_reject_inconsistent_or_duplicate_rows(ledger, replacemen
     source.write_text(source.read_text().replace("gdpr:rec:2,0,1,1", replacement))
     with pytest.raises(ValueError, match="evidence"):
         read_balances(source, units)
+
+
+def test_generation_spec_uses_active_v32_joint_quotas():
+    import json
+
+    from src.build_locked_test_blind import PROTOCOL, generation_spec
+    from src.check_locked_test_quotas import quotas
+
+    protocol = json.loads(PROTOCOL.read_text(encoding="utf-8"))
+    gdpr05 = next(
+        batch for batch in protocol["regulations"]["gdpr"]["batches"]
+        if batch["id"] == "gdpr-05"
+    )
+    counts = quotas("gdpr", gdpr05["quota"])
+    instructions = generation_spec(protocol, gdpr05, counts)
+    assert protocol["protocol_version"].startswith("v3.2-")
+    assert f"\x60{PROTOCOL.name}\x60" in instructions
+    assert "| single_hop | recital_only | low | 2 |" in instructions
+    assert "| conflicting_or_conditional | article_only | low | 2 |" in instructions
+    assert "| numeric_or_table | recital_only | low |" not in instructions

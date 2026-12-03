@@ -1,0 +1,9 @@
+3d9d43d0deee0e08696168f96063c93c80f18ab57837171addf01f7f4ca6b275  ./README.md
+95eac1c60164a638eb256c3cfd775cdbd3fb8ee9df5404431ecfa688852d66d1  ./outputs/v7/gdpr-04_v6_to_v7_diff.md
+fd1b7f64681637017aee59c49eb45aec1a33923946ea59e15dd04f78a38db4b4  ./outputs/v7/gdpr-04_v7_questions.csv
+567c3ca11e8094dc443b2cb5afcc8eae1818b40505130052f1275e9e85b4879f  ./outputs/v7/q185_diff.json
+6c014d1b054a787f695526df0623a375778aa27a6e7d682154555fd4ef31769a  ./review/formal_validator.txt
+a1e62932f45dcbf9b3f36c117bd55d8af37b329f8b1edeb4e4baeba56fafab7b  ./review/pytest.txt
+b4a07f60c92a6613506c34dcf9d0888aa896e6f8ef6c4aa91d28974870825bdd  ./review/quota.csv
+1b75018a754220d1a4c7ad3d43d6b61aa1e49c8832cf7ec851133e785e21d1dc  ./review/quota_diff.csv
+3bec14a628787545372ef0227a89112f3b30c79d58fb80842e102b40e60d9357  ./review/verification.json

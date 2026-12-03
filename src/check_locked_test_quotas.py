@@ -14,7 +14,7 @@ from src.check_questions import COLUMNS, check_rows
 from src.corpus import load_units
 from src.evidence import resolve_evidence
 
-PROTOCOL = Path("eval/dev_pilot_p1/locked_test_quotas_v3.json")
+PROTOCOL = Path("eval/dev_pilot_p1/locked_test_quotas_v3_2.json")
 CANDIDATES = Path("eval/candidates")
 SOURCES = (
     Path("eval/questions.csv"),

@@ -1,0 +1,33 @@
+{
+  "id": "Q185",
+  "original": {
+    "id": "Q185",
+    "split": "test",
+    "type": "conflicting_or_conditional",
+    "question": "When two entities co-determine how user records are handled and divide compliance duties between themselves under the GDPR, does that internal deal restrict which partner an individual can approach to enforce their privacy rights?",
+    "gold_answer": "Joint controllers must transparently allocate their compliance responsibilities through an arrangement unless Union or Member State law determines them, but irrespective of that arrangement's terms, a data subject may exercise their GDPR rights in respect of and against each of the controllers.",
+    "gold_evidence": "gdpr:art:26::They shall in a transparent manner determine their respective responsibilities for compliance with the obligations under this Regulation, in particular as regards the exercising of the rights of the data subject and their respective duties to provide the information referred to in Articles 13 and 14, by means of an arrangement between them unless, and in so far as, the respective responsibilities of the controllers are determined by Union or Member State law to which the controllers are subject. || gdpr:art:26::3. Irrespective of the terms of the arrangement referred to in paragraph 1, the data subject may exercise his or her rights under this Regulation in respect of and against each of the controllers.",
+    "notes": "GDPR | author:ai | human_review:pending"
+  },
+  "candidate": {
+    "id": "Q185",
+    "split": "test",
+    "type": "single_hop",
+    "question": "When two entities co-determine how user records are handled and divide compliance duties between themselves under the GDPR, does that internal deal restrict which partner an individual can approach to enforce their privacy rights?",
+    "gold_answer": "No. Regardless of the arrangement, the individual can exercise their GDPR rights against each joint controller.",
+    "gold_evidence": "gdpr:art:26::3. Irrespective of the terms of the arrangement referred to in paragraph 1, the data subject may exercise his or her rights under this Regulation in respect of and against each of the controllers.",
+    "notes": "GDPR | author:ai | human_review:pending"
+  },
+  "lexical_overlap_before": 0.22727272727272727,
+  "lexical_overlap_after": 0.045454545454545456,
+  "field_changes": [
+    "type",
+    "gold_answer",
+    "gold_evidence"
+  ],
+  "source_baseline": "1824e8c76801d69d39a2be88ed625f334f80c9b6",
+  "date_shanghai": "2026-12-03",
+  "status": "candidate_pending_coordinator_acceptance",
+  "sha256_v6": "1292d82eb7a7a5e79db5437accbc13deed2275f1a94db1a6daa1a12043f94622",
+  "sha256_v7": "fd1b7f64681637017aee59c49eb45aec1a33923946ea59e15dd04f78a38db4b4"
+}

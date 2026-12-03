@@ -74,7 +74,7 @@ All omitted cells are zero. These counts govern this batch.
 
 ## Sources and evidence
 
-- Use `question_rules.md` and the frozen `locked_test_quotas_v3.json`.
+- Use `question_rules.md` and the frozen `{PROTOCOL.name}`.
 - Copy each gold quote exactly from `data/processed/gdpr.jsonl`; the quote must occur
   exactly once in its named unit. Use `data/raw/gdpr.html` to check the surrounding
   legal context. Use the GDPR text and `data/processed/ai_act.jsonl` to check genuine
@@ -145,7 +145,7 @@ def build(batch_id, output):
         "evidence_availability.csv": availability,
         "blind_generation_spec.md": generation_spec(protocol, batch, counts).encode(),
         "question_rules.md": (
-            "# Frozen question-writing rules · v3.1\n\n"
+            f"# Frozen question-writing rules · {protocol['protocol_version']}\n\n"
             "The batch specification governs exact quotas, distinct multi-hop source units, "
             "and cumulative absence limits. The GDPR is the only source of positive evidence.\n\n"
             "## 3. Question text (R-Q)\n" + excerpt
