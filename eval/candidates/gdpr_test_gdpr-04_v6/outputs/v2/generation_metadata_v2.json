@@ -1,0 +1,112 @@
+{
+  "batch_id": "gdpr-04",
+  "revision": "v2",
+  "protocol_version": "v3.1-2026-11-27",
+  "regulation": "gdpr",
+  "split": "test",
+  "assigned_ids": [
+    "Q175",
+    "Q176",
+    "Q177",
+    "Q178",
+    "Q179",
+    "Q180",
+    "Q181",
+    "Q182",
+    "Q183",
+    "Q184",
+    "Q185",
+    "Q186",
+    "Q187",
+    "Q188",
+    "Q189",
+    "Q190",
+    "Q191",
+    "Q192"
+  ],
+  "total_questions": 18,
+  "band_distribution": {
+    "high": 8,
+    "low": 7,
+    "unanswerable_na": 3
+  },
+  "revision_scope": {
+    "unchanged_locked_ids": [
+      "Q175",
+      "Q180",
+      "Q181",
+      "Q185",
+      "Q186",
+      "Q189",
+      "Q192"
+    ],
+    "replaced_for_cross_batch_dedup_ids": [
+      "Q176",
+      "Q177",
+      "Q179",
+      "Q182",
+      "Q184",
+      "Q187",
+      "Q188",
+      "Q190"
+    ],
+    "revised_or_replaced_for_quality_ids": [
+      "Q178",
+      "Q183",
+      "Q191"
+    ]
+  },
+  "provider": "Google",
+  "model": "Gemini (exact minor model build/version string not exposed in runtime environment)",
+  "generation_timestamp": "2026-12-02T20:31:57-05:00",
+  "generation_parameters": {
+    "seed": "unavailable (not exposed by runtime)",
+    "temperature": "unavailable (not exposed by runtime)",
+    "top_p": "unavailable (not exposed by runtime)",
+    "top_k": "unavailable (not exposed by runtime)",
+    "max_output_tokens": "unavailable (not exposed by runtime)",
+    "note": "Exact sampling parameters and internal model snapshot ID are not exposed to the assistant runtime and are reported accurately as unavailable."
+  },
+  "prompt": {
+    "file": "gdpr-04_v2_deliverables/generation_prompt_v2.txt",
+    "sha256": "cd43aaf8371f7a05b8a067a9ef70ab69cacb8564777fc5eb19877680d9ac32f1"
+  },
+  "preserved_v1_reference": {
+    "directory": "gdpr-04_deliverables",
+    "csv_file": "gdpr-04_deliverables/gdpr-04_questions.csv",
+    "csv_sha256": "c90af9c637ee99555aa287bf811d4ea99638d52fdff6b07a12487a5160096256"
+  },
+  "input_bundle": "gemini_gdpr-04_blind_v3_1.zip",
+  "input_files_sha256": {
+    "blind_generation_spec.md": "3f7391305e60062ca06567b2f9750877bc7b3f4d622786b8875d925ce6394f53",
+    "data/processed/ai_act.jsonl": "c4a5b3999f5af5e37f301ceb7f9b1ab2ec311b96583d53044871a9e7089dfa8f",
+    "data/processed/gdpr.jsonl": "e8bbb70c2be3890d8f8307ad26cf583c9b41b17b291094851913806ac3de0df6",
+    "data/raw/gdpr.html": "fde27ea4627c51465d51a45268c18f05ed772ab0163382ca34ed3e83d9f98126",
+    "evidence_availability.csv": "3d0c3d6739b6886436835b20df54a1a81a10416d4e91fe8775eda0a7a197d3ba",
+    "locked_test_quotas_v3.json": "e8f2fde72b36298e030c416bc090e86d95db1afbdde7fcf6616b1f9ba0c2cc4c",
+    "question_rules.md": "34012fae2d1a5f9397243c7ab036b8a64c429ab113403142f23bb59a43c3b867"
+  },
+  "output_files_sha256": {
+    "gdpr-04_v2_questions.csv": "1acfcf1bc503122b304f8a789fc328fbc81aa994c5318d0da16df484dcd526d7",
+    "generation_prompt_v2.txt": "cd43aaf8371f7a05b8a067a9ef70ab69cacb8564777fc5eb19877680d9ac32f1",
+    "gdpr-04_v1_to_v2_diff_report.md": "10e8d31a6a68bcb2530674b843a07661a0f82e71b003eff707d0e17aa63d16c6",
+    "gdpr-04_v2_validation_report.md": "a6e2c1e9580e9fc4f926f5b5a1e0ace43066cff307bce165b816d3b47604da61",
+    "gdpr-04_v2_review_and_risk_checklist.md": "cb0c49027ab3e8d8a2cf4ad01b6aa941722cd398e4eb725f49c95205ca7f0da1"
+  },
+  "verification_summary": {
+    "hard_errors": 0,
+    "overlap_warnings": 0,
+    "soft_length_warnings": 6,
+    "exact_13_cell_quota_match": true,
+    "locked_7_questions_identical_to_v1": true,
+    "evidence_availability_compliant": true,
+    "verbatim_unique_quotes_verified": true,
+    "multihop_necessity_ablation_verified": true,
+    "cross_batch_semantic_dedup_completed": false,
+    "cross_batch_semantic_dedup_note": "Blind revision without access to invisible historical batches (gdpr-01..03); independent coordinator must review remaining balance-1 units (Q179, Q182, Q184, Q187, Q188) and new unanswerable topics (Q190, Q191).",
+    "frozen_inputs_unmodified": true,
+    "v1_originals_unmodified": true,
+    "locked_test_retrieval_or_scoring_run": false,
+    "gdpr_05_generated": false
+  }
+}

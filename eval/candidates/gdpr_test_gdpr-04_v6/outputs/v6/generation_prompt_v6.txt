@@ -1,0 +1,15 @@
+gdpr-04 v5 已完成独立审阅。仅发现 Q180 的题干泄露了比较基准，导致 Article 24 不是必要证据。
+
+请只将 Q180 的 question 字段替换为：
+
+Compared with the GDPR's general controller measures, which two additional factors must controllers take into account when implementing data protection by design?
+
+原因：v5 题干直接列出了 nature、scope、context、purposes、risks，导致仅阅读 Article 25 即可回答；修订后需要比较 Article 24(1) 与 Article 25(1) 才能确定两个新增因素。
+
+其他所有内容保持不变，包括 Q180 的 gold_answer、gold_evidence、notes，以及其余17题的全部字段。
+
+请输出完整 v6 CSV、对应元数据、实际 Prompt、v5→v6 差异报告和全批验证报告。
+
+重新确认 High 重合度、13个精确联合配额、引文唯一性和证据余额。保留所有 `human_review:pending`。
+
+不得运行 Locked Test 检索或评分，不得启动 gdpr-05。完成后立即停止。

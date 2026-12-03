@@ -1,0 +1,81 @@
+{
+  "batch_id": "gdpr-04",
+  "protocol_version": "v3.1-2026-11-27",
+  "regulation": "gdpr",
+  "split": "test",
+  "assigned_ids": [
+    "Q175",
+    "Q176",
+    "Q177",
+    "Q178",
+    "Q179",
+    "Q180",
+    "Q181",
+    "Q182",
+    "Q183",
+    "Q184",
+    "Q185",
+    "Q186",
+    "Q187",
+    "Q188",
+    "Q189",
+    "Q190",
+    "Q191",
+    "Q192"
+  ],
+  "total_questions": 18,
+  "band_distribution": {
+    "high": 8,
+    "low": 7,
+    "unanswerable_na": 3
+  },
+  "provider": "Google",
+  "model": "Gemini (exact minor model build/version string not exposed in runtime environment)",
+  "generation_timestamp": "2026-12-02T20:12:23-05:00",
+  "generation_parameters": {
+    "seed": "unavailable (not exposed by runtime)",
+    "temperature": "unavailable (not exposed by runtime)",
+    "top_p": "unavailable (not exposed by runtime)",
+    "top_k": "unavailable (not exposed by runtime)",
+    "max_output_tokens": "unavailable (not exposed by runtime)",
+    "note": "Exact sampling parameters and internal model snapshot ID are not exposed to the assistant runtime and are reported accurately as unavailable."
+  },
+  "prompt": {
+    "file": "gdpr-04_deliverables/generation_prompt.txt",
+    "sha256": "097ed0a507171d93729a8e3b4fdf107d97707ed23deb02549afdc95210197f21"
+  },
+  "input_bundle": "gemini_gdpr-04_blind_v3_1.zip",
+  "input_files_sha256": {
+    "blind_generation_spec.md": "3f7391305e60062ca06567b2f9750877bc7b3f4d622786b8875d925ce6394f53",
+    "data/processed/ai_act.jsonl": "c4a5b3999f5af5e37f301ceb7f9b1ab2ec311b96583d53044871a9e7089dfa8f",
+    "data/processed/gdpr.jsonl": "e8bbb70c2be3890d8f8307ad26cf583c9b41b17b291094851913806ac3de0df6",
+    "data/raw/gdpr.html": "fde27ea4627c51465d51a45268c18f05ed772ab0163382ca34ed3e83d9f98126",
+    "evidence_availability.csv": "3d0c3d6739b6886436835b20df54a1a81a10416d4e91fe8775eda0a7a197d3ba",
+    "locked_test_quotas_v3.json": "e8f2fde72b36298e030c416bc090e86d95db1afbdde7fcf6616b1f9ba0c2cc4c",
+    "question_rules.md": "34012fae2d1a5f9397243c7ab036b8a64c429ab113403142f23bb59a43c3b867"
+  },
+  "output_files_sha256": {
+    "gdpr-04_questions.csv": "c90af9c637ee99555aa287bf811d4ea99638d52fdff6b07a12487a5160096256",
+    "generation_prompt.txt": "097ed0a507171d93729a8e3b4fdf107d97707ed23deb02549afdc95210197f21",
+    "gdpr-04_validation_report.md": "fc409649d9c73755434d4e0dce854f17524130fa4a822597d721b65a9945f414",
+    "gdpr-04_review_and_risk_checklist.md": "0d9be1367b4faaa5ebf7608ff3e54600348c345bd1362b79d9b67f4c5dc5dbd3"
+  },
+  "verification_summary": {
+    "hard_errors": 0,
+    "soft_warnings": 3,
+    "soft_warning_details": [
+      "Q175: gdpr:art:80 span length 420 chars (>400 soft warning, <=600 hard limit)",
+      "Q181: gdpr:art:5 span length 448 chars (>400 soft warning, <=600 hard limit)",
+      "Q188: gdpr:art:92 span length 537 chars (>400 soft warning, <=600 hard limit)"
+    ],
+    "exact_13_cell_quota_match": true,
+    "evidence_availability_compliant": true,
+    "verbatim_unique_quotes_verified": true,
+    "multihop_necessity_ablation_verified": true,
+    "cross_batch_semantic_dedup_completed": false,
+    "cross_batch_semantic_dedup_note": "Blind generation without access to prior batches (gdpr-01..03); independent coordinator must review balance-1 units and unanswerable topics for cross-batch semantic independence.",
+    "frozen_inputs_unmodified": true,
+    "locked_test_retrieval_or_scoring_run": false,
+    "gdpr_05_generated": false
+  }
+}

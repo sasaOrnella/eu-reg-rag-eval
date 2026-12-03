@@ -29,7 +29,14 @@ def read_rows(path):
         if reader.fieldnames != COLUMNS:
             raise ValueError(f"Unexpected header: {path}")
         rows = list(reader)
-    if any(None in row or any(v is None or "\n" in v or "\r" in v for v in row.values()) for row in rows):
+    # A verbatim source quote may span multiple lines inside a quoted CSV field.
+    if any(
+        None in row or any(
+            value is None or (field != "gold_evidence" and ("\n" in value or "\r" in value))
+            for field, value in row.items()
+        )
+        for row in rows
+    ):
         raise ValueError(f"Malformed CSV rows: {path}")
     return rows
 

@@ -105,6 +105,7 @@ gdpr:art:47
 gdpr:art:48
 gdpr:art:49
 gdpr:art:5
+gdpr:art:50
 gdpr:art:51
 gdpr:art:52
 gdpr:art:53
@@ -137,6 +138,7 @@ gdpr:art:77
 gdpr:art:78
 gdpr:art:79
 gdpr:art:8
+gdpr:art:80
 gdpr:art:81
 gdpr:art:82
 gdpr:art:83
@@ -157,7 +159,10 @@ gdpr:art:96
 gdpr:art:97
 gdpr:art:98
 gdpr:art:99
+gdpr:rec:105
+gdpr:rec:116
 gdpr:rec:143
+gdpr:rec:148
 gdpr:rec:151
 gdpr:rec:153
 gdpr:rec:160
@@ -170,6 +175,7 @@ gdpr:rec:22
 gdpr:rec:26
 gdpr:rec:27
 gdpr:rec:30
+gdpr:rec:31
 gdpr:rec:32
 gdpr:rec:33
 gdpr:rec:38

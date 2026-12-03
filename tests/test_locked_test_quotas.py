@@ -1,10 +1,11 @@
 """Mechanical fixtures only. All text and evidence are synthetic placeholders."""
+import csv
 import json
 from pathlib import Path
 
 import pytest
 
-from src.check_locked_test_quotas import PROTOCOL, audit_absence, quotas, validate
+from src.check_locked_test_quotas import PROTOCOL, audit_absence, quotas, read_rows, validate
 
 
 @pytest.fixture
@@ -119,3 +120,25 @@ def test_positive_unit_reuse_is_counted_per_question_across_batches(scaffolding)
     _, errors = validate(spec, old, dev, [third], units, ("gdpr",),
                          batch_id="gdpr-03", previous=new[:36])
     assert errors == [f"{unit} used by 3 new Test questions"]
+
+def test_csv_preserves_source_newlines_in_quoted_gold_evidence(tmp_path):
+    path = tmp_path / "questions.csv"
+    row = {
+        "id": "Q121", "split": "test", "type": "single_hop",
+        "question": "Which rule applies to the event in this fixture?",
+        "gold_answer": "The fixture rule applies.",
+        "gold_evidence": "gdpr:art:50::A source lead-in:\n(a) the rest of the clause.",
+        "notes": "GDPR | author:ai | human_review:pending",
+    }
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(row))
+        writer.writeheader()
+        writer.writerow(row)
+    assert read_rows(path) == [row]
+    row["question"] += "\nExtra question text."
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(row))
+        writer.writeheader()
+        writer.writerow(row)
+    with pytest.raises(ValueError, match="Malformed CSV rows"):
+        read_rows(path)
