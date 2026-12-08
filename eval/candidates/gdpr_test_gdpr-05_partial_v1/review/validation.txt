@@ -1,0 +1,21 @@
+Frozen v3.2 static partial-batch check
+
+Command
+/opt/anaconda3/bin/python -B -m src.check_locked_test_quotas --new eval/candidates/gdpr_test_gdpr-05_partial_v1/gdpr-05_partial_v1_questions.csv --batch gdpr-05 --previous eval/candidates/gdpr_test_gdpr-01_v3/outputs/gdpr-01_v3/gdpr-01_candidates_v3.csv --previous eval/candidates/gdpr_test_gdpr-02_v3/outputs/gdpr-02_v3/gdpr-02_candidates_v3.csv --previous eval/candidates/gdpr_test_gdpr-03_v3/outputs/v3/gdpr-03_candidates_v3.csv --previous eval/candidates/gdpr_test_gdpr-04_v7/outputs/v7/gdpr-04_v7_questions.csv --out eval/candidates/gdpr_test_gdpr-05_partial_v1/review/quota.csv
+Exit status 0
+Annotation checks passed for partial batch gdpr-05. Independent semantic review required.
+
+Unit tests
+/opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider tests/test_locked_test_quotas.py tests/test_build_locked_test_blind.py tests/test_corpus_evidence.py
+Exit status 0
+.......................                                                  [100%]
+23 passed in 0.38s
+
+Independent checks
+Candidate IDs 16 unique
+Verified exact quote spans 23
+High 5 / Low 8 / N/A 3
+11 of 13 cells exact; two cells under by one as documented
+12 Article uses and 4 Recital uses, all within the authoritative balance
+Zero positive reuse of permanently excluded units
+GDPR remaining uses: Article 17 / Recital 302

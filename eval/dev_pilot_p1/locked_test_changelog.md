@@ -1,5 +1,10 @@
 # Locked Test 生成与验收规则变更
 
+## gdpr-05 部分候选归档 · 2026-12-08（Asia/Shanghai）
+
+- 所有者批准[归档 16 道候选](../candidates/gdpr_test_gdpr-05_partial_v1/README.md)。Q197（Article-only Multi-hop High）和 Q200（Mixed Multi-hop High）仍有缺口。GDPR 新增候选累计 88／90。
+- 仅计入本次归档题的正证据使用。永久排除、冻结格及统计规则维持原定义。16 行保持人工签认待完成，Locked Test 保持锁定。
+
 ## v3.2 · 2026-12-03（Asia/Shanghai）
 
 - 评分前正式采用 [v3.2 协议](expansion_protocol_v3_2.md)、[v3.2 配额](locked_test_quotas_v3_2.json) 及 [v3.2 批次表](locked_test_batch_schedule_v3_2.csv)。gdpr-05 的一个序言数值 Low 格迁移至序言单跳 Low。
