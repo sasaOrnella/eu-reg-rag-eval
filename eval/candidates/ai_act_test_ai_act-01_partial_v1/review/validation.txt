@@ -1,0 +1,8 @@
+Frozen v3.2 partial batch ai_act-01: static validation PASS (exit 0).
+Command: python -B -m src.check_locked_test_quotas --batch ai_act-01 --new <archived CSV> --out <quota report> [--previous each of the four complete archived GDPR batches, gdpr-01 v3 / gdpr-02 v3 / gdpr-03 v3 / gdpr-04 v7].
+The partial gdpr-05 archive was checked separately by the repository's duplicate_errors heuristic (no flags); the frozen previous-batch gate was not changed.
+Exact allowlist: Q211–Q228 excluding Q217 and Q219. 16 rows, 20 spans; 13 nonzero target cells, 11 exact and two under by one.
+Archive CSV SHA-256: 2b79d1ec143fc9e4e8f2121cc1cc4de4931e015ad8deec0a62074b899dd0011f
+Evidence ledger delta: 12 Article uses and 4 Recital uses; 126 permanent exclusions unchanged; no unit over capacity.
+Repository tests: python -B -m pytest -q -p no:cacheprovider tests — 106 passed.
+All human_review flags remain pending. No retrieval, model answering or scoring was run.

@@ -1,5 +1,10 @@
 # Locked Test 生成与验收规则变更
 
+## ai_act-01 部分候选归档 · 2026-12-08（Asia/Shanghai）
+
+- 所有者批准[归档 16 道候选](../candidates/ai_act_test_ai_act-01_partial_v1/README.md)。Q217（Article-only Multi-hop Low）来源待核，Q219（Mixed Multi-hop High）语义未通过并登记缺口；两行未纳入。AI Act 新增候选累计 16／90。
+- 证据台账只计入本次 16 题的用量。冻结 v3.2、精确联合格、正式题库及统计规则不变；所有行仍待人工签认，Locked Test 保持锁定。
+
 ## gdpr-05 部分候选归档 · 2026-12-08（Asia/Shanghai）
 
 - 所有者批准[归档 16 道候选](../candidates/gdpr_test_gdpr-05_partial_v1/README.md)。Q197（Article-only Multi-hop High）和 Q200（Mixed Multi-hop High）仍有缺口。GDPR 新增候选累计 88／90。

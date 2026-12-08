@@ -1,0 +1,14 @@
+regulation,split,type,evidence_type,overlap,expected,actual
+ai_act,test,conflicting_or_conditional,article_only,high,1,1
+ai_act,test,conflicting_or_conditional,article_only,low,2,2
+ai_act,test,conflicting_or_conditional,recital_only,low,1,1
+ai_act,test,multi_hop,article_only,high,1,1
+ai_act,test,multi_hop,article_only,low,2,1
+ai_act,test,multi_hop,mixed,high,1,0
+ai_act,test,numeric_or_table,article_only,low,2,2
+ai_act,test,numeric_or_table,recital_only,low,1,1
+ai_act,test,single_hop,article_only,high,2,2
+ai_act,test,single_hop,article_only,low,1,1
+ai_act,test,single_hop,recital_only,high,1,1
+ai_act,test,single_hop,recital_only,low,1,1
+ai_act,test,unanswerable,none,na,2,2
